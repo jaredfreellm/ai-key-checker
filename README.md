@@ -19,3 +19,13 @@ Portable Windows tool. Checks whether AI provider API keys are still valid. No i
 ## Build
 
 Requires nothing but Windows. `csc.exe` ships with .NET Framework 4.x.
+
+build.bat
+
+Output goes to `dist\`.
+
+## Limitations
+
+- Windows only.
+- Needs an outbound connection to the provider API.
+- Does not store anything.
